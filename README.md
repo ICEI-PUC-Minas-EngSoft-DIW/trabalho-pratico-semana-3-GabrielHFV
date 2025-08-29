@@ -8,17 +8,18 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
+- Nome:Gabriel Henrique Fernandes Vieira
+- Matricula:878933
 - Proposta de projeto escolhida:
+O projeto tem como objetivo desenvolver um site voltado para fãs de histórias em quadrinhos (HQs), oferecendo uma plataforma onde os usuários possam visualizar, fazer download e compartilhar HQs de diferentes gêneros e heróis populares, como Batman, Homem-Aranha, Superman, entre outros
 - Breve descrição sobre seu projeto:
 
 
 ## Print do(s) wireframe(s) criado
 
-<<  COLOQUE A IMAGEM AQUI >>
+<<  ![alt text](image.png) >>
 
 
 ## Print da home-page criada
 
-<<  COLOQUE A IMAGEM AQUI >>
+<<  ![alt text](image-1.png) >>
